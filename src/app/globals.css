@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+}
+
+:root {
+  --bakery-bg: #fff6f2;
+  --bakery-paper: #fffcf9;
+  --bakery-blush: #fceae4;
+  --bakery-cocoa: #4a2b24;
+  --bakery-muted: #7d5b53;
+  --bakery-rose: #a45250;
+  --bakery-maroon: #7b2d2c;
+  --bakery-butter: #f8d5a3;
+  --bakery-sage: #2f7a57;
+}
+
+html,
+body,
+button,
+input,
+select,
+textarea {
+  font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: var(--bakery-bg);
+  color: var(--bakery-cocoa);
+}
+
+.font-editorial {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+/* Pastel vertical bakery awning stripes (inspired by illustrated bakery PPTs) */
+.bg-bakery-stripes {
+  background-color: #fff6f2;
+  background-image: repeating-linear-gradient(
+    90deg,
+    #fff6f2 0px,
+    #fff6f2 42px,
+    #fdebe4 42px,
+    #fdebe4 76px
+  );
+}
+
+/* Tactile offset cocoa card (from Pink Red & Brown Playful Bakery PPT) */
+.bakery-card {
+  background-color: #fffcf9;
+  border: 1.5px solid #4a2b24;
+  box-shadow: 4px 4px 0px #4a2b24;
+}
+
+.bakery-card-blush {
+  background-color: #fceae4;
+  border: 1.5px solid #4a2b24;
+  box-shadow: 4px 4px 0px #4a2b24;
+}
+
+.bakery-card-soft {
+  background-color: #fffcf9;
+  border: 1.5px solid #e2c8be;
+  box-shadow: 0 3px 12px rgba(74, 43, 36, 0.04);
+}
+
+.bakery-pill {
+  background-color: #fffcf9;
+  border: 1.5px solid #4a2b24;
+  box-shadow: 2.5px 2.5px 0px #4a2b24;
+}
+
+.bakery-btn-primary {
+  background-color: #a45250;
+  color: #fffcf9;
+  border: 1.5px solid #4a2b24;
+  box-shadow: 3px 3px 0px #4a2b24;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.15s ease;
+}
+
+.bakery-btn-primary:hover {
+  background-color: #8f4240;
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #4a2b24;
+}
+
+.bakery-btn-primary:active {
+  transform: translate(1.5px, 1.5px);
+  box-shadow: 1.5px 1.5px 0px #4a2b24;
+}
+
+.bakery-btn-secondary {
+  background-color: #fffcf9;
+  color: #4a2b24;
+  border: 1.5px solid #4a2b24;
+  box-shadow: 3px 3px 0px #4a2b24;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.15s ease;
+}
+
+.bakery-btn-secondary:hover {
+  background-color: #fceae4;
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #4a2b24;
+}
+
+.bakery-btn-secondary:active {
+  transform: translate(1.5px, 1.5px);
+  box-shadow: 1.5px 1.5px 0px #4a2b24;
+}
+
+/* Custom range slider for Harga Jual */
+input[type="range"] {
+  accent-color: #a45250;
+}

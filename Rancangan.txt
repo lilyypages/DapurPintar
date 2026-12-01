@@ -1,0 +1,84 @@
+Ide fitur berbayar berupa **Katalog Snack + Pemesanan Paket (Snack Box) + Rekap Otomatis** justru mengunci model bisnis SaaS-mu dengan sangat pas. Di lapangan, ibu-ibu penjual kue basah dan *bakery* rumahan memang paling sering pusing saat menerima pesanan borongan seperti *snack box*—harus merakit isi per kotak, menghitung total modal gabungan, lalu merekap omzet dan untung bersihnya.
+
+Berikut draf lengkap yang bisa langsung kamu pakai sebagai kerangka dokumen maupun bahan *pitch deck*.
+
+---
+
+## 1. Latar Belakang
+
+Usaha Mikro, Kecil, dan Menengah (UMKM) di sektor kuliner—khususnya *home-bakery*, kue basah, dan katering *snack box* yang mayoritas dijalankan oleh ibu rumah tangga—memiliki potensi pasar yang besar. Namun, sebagian besar pelaku usaha masih mengelola pencatatan secara manual atau hanya mengandalkan perkiraan.
+
+Masalah utama yang sering terjadi adalah kesalahan dalam menentukan Harga Pokok Produksi (HPP) dan harga jual. Banyak pemilik usaha hanya menghitung biaya bahan baku utama, tanpa memperhitungkan biaya operasional seperti gas, listrik, kemasan, dan tenaga kerja. Selain itu, ketika menerima pesanan paket campuran (seperti 100 kotak *snack box* dengan 4 jenis isian berbeda), mereka kesulitan menghitung total modal, kebutuhan bahan, serta keuntungan bersih secara cepat. Akibatnya, usaha terlihat ramai pesanan, tetapi keuntungan riilnya sangat tipis atau bahkan merugi tanpa disadari.
+
+## 2. Rumusan Masalah
+
+1. Bagaimana membantu pelaku UMKM *bakery* dan *snack* menghitung HPP serta menentukan harga jual yang akurat tanpa harus memahami rumus akuntansi atau *spreadsheet* yang rumit?
+2. Bagaimana mempermudah pengelolaan variasi produk dan paket pesanan campuran (seperti *snack box*) agar pemilik usaha langsung mengetahui total modal dan keuntungan per pesanan?
+3. Bagaimana menyediakan rekap penjualan dan analisis keuntungan sederhana agar pelaku UMKM dapat mengetahui produk mana yang paling menguntungkan?
+
+## 3. Tujuan
+
+1. Menyediakan platform web berbasis SaaS yang ringan, ramah pengguna (khususnya bagi ibu-ibu pelaku UMKM), dan menggunakan bahasa yang mudah dipahami.
+2. Menghilangkan risiko "rugi halus" akibat salah hitung HPP dan perubahan harga bahan baku.
+3. Membantu pelaku UMKM mengelola katalog produk, mencatat pesanan borongan (*snack box*), serta memantau rekap omzet dan laba bersih secara otomatis.
+
+## 4. Solusi yang Ditawarkan
+
+**DapurPintar** adalah aplikasi web SaaS (*Software as a Service*) untuk manajemen modal, harga jual, dan pencatatan pesanan khusus UMKM *bakery* dan *snack* rumahan. Kue lebaran
+
+Sistem dirancang dengan skema **Freemium**: fitur perhitungan modal dan harga jual diberikan **gratis** agar mudah diadopsi oleh ibu-ibu tanpa hambatan biaya, sementara fitur manajemen katalog, pemesanan *snack box*, dan rekap keuangan otomatis ditawarkan pada paket **Pro** dengan harga terjangkau bagi usaha yang mulai berkembang.
+
+---
+
+## 5. Daftar Fitur Aplikasi
+
+### A. Paket Gratis (3 Fitur Utama)
+
+1. **Catat Bahan & Resep (Auto-HPP):** Pengguna memasukkan daftar bahan baku beserta harga belinya, lalu menyusun resep per produk. Jika harga bahan naik (misalnya telur atau mentega), pengguna cukup mengubah harga di satu tempat dan modal semua resep otomatis ter-update. Biaya gas, listrik, dan kemasan disediakan estimasi *default* agar tidak merepotkan.
+2. **Rekomendasi Harga Jual:** Pengguna cukup memilih target keuntungan yang diinginkan (misalnya 30% atau untung Rp2.000/pcs), sistem langsung menampilkan rekomendasi harga jual yang aman.
+3. **Cek Produk Paling Cuan:** Ringkasan visual sederhana yang membandingkan produk mana yang margin keuntungannya paling besar dan mana yang paling tipis.
+
+### B. Paket Berbayar / Pro (Manajemen Jualan & Pesanan)
+
+1. **Katalog Produk Terintegrasi:** Pengguna bisa menyusun katalog semua varian *snack*/kue yang dijual (tampilan depan berisi nama produk dan harga jual untuk dibagikan ke pelanggan, sementara di sisi *backend* otomatis terhubung dengan data modal bahan dan untung bersih per item).
+2. **List Pemesanan & Perakit Paket (*Snack Box*):** Fitur pencatatan antrean pesanan pelanggan. Mendukung pesanan satuan maupun **paket campuran**.
+* *Contoh kasus:* Pesanan Bu Anto — **100 Snack Box** berisi: 1 gorengan + 1 kue manis + 1 air mineral + 1 jajanan pasar + 1 dus kemasan. Sistem langsung menjumlahkan total modal 100 kotak, harga jual ke Bu Anto, dan estimasi untung bersih dari pesanan tersebut.
+
+
+3. **Rekap Penjualan & Keuntungan Otomatis:** Laporan otomatis (harian, mingguan, atau bulanan) yang menampilkan total pesanan selesai, total omzet (penjualan kotor), total modal keluar, dan total untung bersih.
+
+---
+
+## 6. Fungsi Utama bagi Pengguna
+
+* **Penghemat Waktu:** Tidak perlu lagi menghitung ulang modal dengan kalkulator atau buku tulis setiap kali harga bahan berubah atau ada pesanan *snack box* dengan isi berbeda-beda.
+* **Pengaman Margin:** Memastikan setiap kue atau paket *snack box* yang terjual benar-benar menghasilkan keuntungan bersih.
+* **Alat Bantu Katalog & Promosi:** Memudahkan ibu-ibu melihat daftar harga jual sendiri sekaligus mengirim daftar menu ke calon pembeli.
+* **Pengambil Keputusan Bisnis:** Membantu pemilik usaha melihat rekap keuangan secara nyata untuk menentukan menu unggulan dan target produksi.
+
+---
+
+## 7. Rencana Pengembangan (Tech Stack, Database & Hosting)
+
+Karena fokus awalmu adalah **membuat *prototype* web yang bisa langsung dicoba saat *pitching*** (dan bisa dikembangkan lebih lanjut), berikut rekomendasi arsitektur yang cepat dibangun, gratis untuk *hosting*, dan rapi strukturnya:
+
+| Komponen | Rekomendasi Utama (Web Fullstack) | Fungsi |
+| --- | --- | --- |
+| **Framework Web** | **Next.js (TypeScript) + Tailwind CSS** | Membangun tampilan *mobile-friendly* (nyaman dibuka di HP ibu-ibu) sekaligus API *backend* dalam satu proyek. |
+| **Database** | **PostgreSQL (via Supabase atau Neon)** + **Prisma ORM** | Menyimpan data bahan baku, resep, katalog produk, detail pesanan *snack box*, dan rekap transaksi. Keduanya punya *free tier* yang sangat cukup. |
+| **Hosting Web** | **Vercel** | *Deploy* langsung dari GitHub, gratis, cepat, dan langsung dapat link HTTPS untuk didemokan saat presentasi. |
+| **Alternatif Super Cepat (Khusus Demo)** | **Next.js + `localStorage**` *(tanpa database dulu)* | Kalau waktu pengerjaan mepet, data bisa disimpan sementara di browser (`localStorage`) dengan beberapa data *dummy* (misal resep brownies & pesanan Bu Anto) supaya *prototype* tetap interaktif saat presentasi. |
+
+### Gambaran Sederhana Struktur Tabel Database
+
+Kalau kamu langsung pakai PostgreSQL/Supabase, cukup siapkan 5 tabel inti ini agar fitur gratis dan fitur *snack box* berjalan mulus:
+
+1. `ingredients` (id, nama_bahan, harga_beli, jumlah_beli, satuan)
+2. `products` (id, nama_produk, kategori, harga_jual, biaya_overhead, is_in_catalog)
+3. `product_recipes` (id, product_id, ingredient_id, jumlah_pakai) — *penghubung produk & bahan untuk hitung HPP otomatis*
+4. `orders` (id, nama_pemesan, tanggal_ambil, jumlah_paket, status, total_harga_jual, total_modal, total_untung)
+5. `order_items` (id, order_id, product_id, qty_per_paket) — *menyimpan rincian isi snack box (1 gorengan, 1 air, dll.)*
+
+---
+
+Kalau draf ini sudah cocok, langkah selanjutnya kita bisa **memetakan isi draf ini langsung ke 11 slide *pitch deck*** (termasuk bikin angka kasar untuk ukuran pasar & proyeksi keuangan), atau **mulai merancang tampilan layar (*wireframe*) dan kode *prototype*-nya**. Mana yang mau kamu kerjakan duluan?

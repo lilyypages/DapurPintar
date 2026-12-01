@@ -1,0 +1,138 @@
+Supaya gampang dipakai ibu-ibu di HP dan keren saat kamu demo di depan dosen, kuncinya adalah **hindari tabel yang sempit dan form yang terlalu panjang**. Gunakan desain berbasis **Kartu (*Card*)**, **Tombol Besar**, dan **Popup (*Modal*)**.
+
+Berikut rincian tampilan, model input, dan alur tiap halamannya.
+
+---
+
+## 0. Halaman Home & Login Dummy
+
+### Halaman Home (Landing Page)
+
+Buat satu halaman pendek yang bisa di-scroll cepat saat presentasi:
+
+* **Bagian Atas (Hero):** Judul singkat (*"Hitung Modal Kue & Snack Box Tanpa Pusing Excel"*), 1 kalimat penjelasan, dan tombol besar **"Mulai Sekarang"**.
+* **Bagian Tengah:** 3 kartu kecil berisi manfaat utama (*Auto-Hitung Modal*, *Rakit Snack Box*, *Rekap Untung Otomatis*).
+* **Bagian Bawah:** Tabel perbandingan singkat **Paket Gratis vs Paket Pro**.
+
+### Halaman Login Dummy
+
+Karena ini *prototype*, **jangan pakai form ketik email/password**. Cukup tampilkan **2 Kartu Pilihan Besar** supaya saat demo kamu bisa langsung klik dan ganti akun dalam 1 detik:
+
+1. **Masuk Akun Gratis** *(Contoh: "Dapur Ibu Sari — Gratis")* → Hanya bisa akses 3 fitur utama. Menu Pro tetap terlihat di navigasi, tapi ada **ikon gembok 🔒** (kalau diklik muncul popup *"Upgrade ke Pro Rp29.000/bln"*). Ini penting supaya dosen melihat jelas model bisnis SaaS-mu.
+2. **Masuk Akun Pro** *(Contoh: "Dapur Ibu Sari — Pro")* → Semua fitur terbuka dan sudah terisi data *dummy*.
+
+---
+
+## Navigasi Utama (Menu)
+
+Gunakan **Bottom Navigation Bar** (di layar HP) atau **Sidebar** (di layar laptop) dengan 5 menu utama:
+`Beranda (Cuan)` | `Bahan & Resep` | `Katalog 🔒` | `Pesanan 🔒` | `Rekap 🔒`
+
+---
+
+## A. Paket Gratis (3 Fitur Utama)
+
+### 1. Catat Bahan & Resep (Auto-HPP)
+
+Agar tidak kebanyakan menu, gabungkan jadi **1 halaman dengan 2 Tab** di bagian atas:
+
+* **Tab 1: Daftar Bahan Baku**
+* **Model Tampilan:** Daftar berbentuk **Kartu memanjang**.
+* **Isi Kartu:** Nama bahan (*Telur Ayam*), harga beli (*Rp28.000 / 1.000 gr*), dan tombol kecil **"Ubah Harga"**.
+* **Input (`+ Tambah Bahan`):** Muncul *popup* berisi 3 kotak input saja: `Nama Bahan`, `Harga Beli (Rp)`, dan `Berat/Isi` + *dropdown* satuan (`gram`, `ml`, `pcs`).
+* **Efek Demo:** Begitu harga telur diubah di *popup*, muncul notifikasi hijau kecil: *"Harga telur diperbarui! Modal 4 resep otomatis ikut berubah."*
+
+
+* **Tab 2: Resep Saya**
+* **Model Tampilan:** Daftar kartu kue/snack (misal: *Brownies Panggang*, *Nastar 500gr*, *Risoles*). Tiap kartu menampilkan **Total Modal per pcs/toples**.
+* **Input (`+ Buat Resep Baru`):** Form vertikal sederhana:
+1. `Nama Produk` & `Hasil Jadi` (misal: `10 pcs` atau `4 toples`).
+2. **Pilih Bahan:** Baris dinamis berisi *dropdown* pilih bahan + kotak angka takaran (gram/pcs) + tombol `+ Tambah Bahan Lain`.
+3. **Biaya Tambahan (Gas, Listrik, Kemasan):** Sudah terisi angka *default* (misal Rp1.500/pcs atau 10%) di dalam kotak yang bisa diedit kalau mau.
+
+
+
+
+
+### 2. Rekomendasi Harga Jual
+
+Daripada bikin menu terpisah, **letakkan fitur ini langsung di bagian bawah halaman Detail Resep** (jadi habis bikin resep, pengguna langsung bisa atur harga jualnya).
+
+* **Model Input:**
+* **Tombol Pilihan Cepat (*Quick Chips*):** `Untung 30%` | `Untung 50%` | `Untung 100%` | `Atur Manual (Rp)`.
+* Atau pakai **Slider** yang bisa digeser-geser angkanya.
+
+
+* **Model Output (Kotak Hasil Besar):** Menampilkan 3 angka mencolok:
+* Modal per pcs: `Rp3.500`
+* **Rekomendasi Harga Jual:** `Rp5.000` *(dibulatkan otomatis ke ratusan terdekat biar enak dilihat)*
+* Untung Bersih per pcs: `+Rp1.500`
+
+
+* **Tombol Aksi:** **"Simpan Harga Jual"**.
+
+### 3. Cek Produk Paling Cuan (Halaman Beranda)
+
+Ini halaman pertama yang muncul setelah login.
+
+* **Bagian Atas:** 2 Kartu Highlight berdampingan:
+* Kartu Hijau: **Paling Cuan** (*Nastar 500gr — Untung 45%*)
+* Kartu Merah/Oranye: **Margin Tipis** (*Risoles — Untung 15%*)
+
+
+* **Bagian Bawah:** **Grafik Batang Horizontal (*Bar Chart*)** sederhana yang mengurutkan semua produk dari persentase untung tertinggi ke terendah, lengkap dengan label warna:
+* Hijau = Aman/Cuan
+* Kuning = Standar
+* Merah = Terlalu tipis, pertimbangkan naikkan harga.
+
+
+
+---
+
+## B. Paket Pro (Manajemen Jualan & Pesanan)
+
+### 4. Katalog Produk Terintegrasi
+
+* **Model Tampilan:** **Grid 2 Kolom** (seperti etalase menu makanan).
+* **Isi Tiap Kartu:**
+* Nama Produk & **Harga Jual** (teks besar).
+* **Info Khusus Pemilik** (kotak kecil warna abu-abu di bawahnya): `Modal: Rp3.500 • Untung: Rp1.500`.
+* **Saklar (*Toggle Switch*):** `Tampilkan di Katalog` (ON/OFF).
+
+
+* **Tombol Aksi Utama (di pojok atas/bawah):** **"Bagikan Katalog ke WhatsApp"**. Saat diklik, sistem menyalin teks rapi berisi daftar menu dan harga jualnya saja (modal dan untung disembunyikan) supaya ibu-ibu tinggal *paste* ke WA pelanggan.
+
+### 5. List Pemesanan & Perakit Paket (Snack Box / Hampers)
+
+* **Model Tampilan Utama:** Daftar **Kartu Antrean Pesanan**, diurutkan dari tanggal ambil terdekat. Tiap kartu punya label status yang bisa diklik untuk diubah: `Belum Dibuat` → `Diproses` → `Selesai`.
+* **Input (`+ Catat Pesanan Baru`):**
+1. **Info Pemesan:** `Nama Pemesan` (*Bu Anto*), `Tanggal Ambil`, dan `Catatan` (opsional).
+2. **Pilih Tipe Pesanan (Toggle 2 Tab):** `Pesanan Satuan` atau `Paket (Snack Box / Hampers)`.
+3. **Jika pilih Paket:**
+* Input: `Jumlah Paket` (misal: `100` box).
+* **Perakit Isi per 1 Box:** Pilih item dari katalog pakai *dropdown*/checkbox + jumlah per box (`1x Gorengan`, `1x Kue Manis`, `1x Air Mineral`, `1x Jajanan Pasar`, `1x Dus Kemasan`).
+
+
+4. **Kotak Ringkasan Otomatis (Sticky di bawah layar):**
+* Total Modal 100 Box: `Rp650.000`
+* Harga Jual ke Bu Anto: `Rp1.000.000` *(bisa diedit kalau mau kasih diskon)*
+* **Estimasi Untung Bersih:** `+Rp350.000`
+
+
+
+
+
+### 6. Rekap Penjualan & Keuntungan Otomatis
+
+* **Filter di Bagian Atas:** Tombol pilihan periode (`Hari Ini` | `Minggu Ini` | `Bulan Ini`).
+* **3 Kartu Angka Besar (Ringkasan Keuangan):**
+* Total Omzet (Uang Masuk)
+* Total Modal Keluar
+* **Total Untung Bersih** *(dibuat paling besar dan berwarna hijau)*
+
+
+* **Bagian Bawah:** Daftar riwayat pesanan yang berstatus `Selesai` pada periode tersebut (misal: *Bu Anto — 100 Snack Box — Untung Rp350.000*).
+
+---
+
+Dengan pembagian seperti ini, tiap halaman punya tugas yang jelas dan tidak penuh sesak. Kalau sudah pas, tahap berikutnya kita bisa langsung **bikin struktur tabel databasenya** (atau struktur data JSON kalau mau pakai `localStorage` dulu). Mau lanjut ke situ?
